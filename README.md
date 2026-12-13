@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Hassan 👋
 
-<!--
-**hassankira/hassankira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Python | SQL | Data Visualization
+I’m passionate about data analysis and transforming raw data into meaningful insights that support better decision-making.
 
-Here are some ideas to get you started:
+I work with Python and its data analysis ecosystem, developing practical projects to strengthen my analytical and technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+Programming & Data Analysis
+
+* Python
+* Pandas
+* NumPy
+* SQL
+
+Data Visualization
+
+* Matplotlib
+* Tableau
+
+Machine Learning
+
+* Scikit-learn
+* Linear Regression
+* Model Evaluation
+
+Tools
+
+* Jupyter Notebook
+* Git & GitHub
+* VS Code
+
+  
+### Featured Projects
+
+Projects demonstrating my practical experience in data analysis, data visualization, and machine learning.
+
+More projects coming soon!
+
+### Currently Learning
+
+* Advanced Python for Data Analysis
+* SQL & Database Management
+* Data Visualization and Business Intelligence
+* Statistical Analysis
+
+### Connect with me
+* GitHub: https://github.com/hassankira
